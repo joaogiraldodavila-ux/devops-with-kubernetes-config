@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: broadcaster
-          image: joaogiraldodavila/devops-with-kubernetes:4.10-prod-broadcaster-3.2
+          image: joaogiraldodavila/devops-with-kubernetes:4.10-prod-broadcaster-3.3
           imagePullPolicy: Always
           env:
             - name: NATS_URL

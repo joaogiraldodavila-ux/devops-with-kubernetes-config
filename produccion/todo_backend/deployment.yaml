@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: todo-backend
-          image: joaogiraldodavila/devops-with-kubernetes:4.10-prod-todo-backend-3.5
+          image: joaogiraldodavila/devops-with-kubernetes:4.10-prod-todo-backend-3.6
           imagePullPolicy: Always
           env:
             - name: PORT
